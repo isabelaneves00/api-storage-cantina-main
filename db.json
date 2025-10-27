@@ -7,78 +7,60 @@
       "senha": "senha123"
     }
   ],
-  "pratos": [
+  "pratos":[
   {
-     "id_prato": 100,
-    "dia": "2025-06-29T00:00:00.000-03:00",
+    "data": "2025-10-27T00:00-03:00",
+    "turno": "integral",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "11:20",
+      "itens": ["arroz", "feijão", "couve", "farofa"],
+      "bebida": "limonada",
+      "img": ["./img/img1.png", "./img/img2.png"]
+    },
+    "lanche": {
+      "titulo": "cafe da tarde",
+      "horario": "14:50",
+      "itens": ["rosquinha", "pao de queijo"],
+      "bebida": "suco de acerola",
+      "img": ["./img/img3.webp", "./img/img4.jpg"]
+    }
+  },
+  {
+    "data": "2025-10-27T00:00-03:00",
+    "turno": "manhã",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "09:30",
+      "itens": ["arroz", "feijão", "couve", "farofa"],
+      "bebida": "limonada",
+      "img": ["./img/img1.png", "./img/img2.png"]
+    }
+  },
+  {
+    "data": "2025-10-27T00:00-03:00",
     "turno": "tarde",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
+    "refeicao": {
+      "titulo": "merenda",
+      "horario": "15:00",
+      "itens": ["arroz", "feijão", "couve", "farofa"],
+      "bebida": "limonada",
+      "img": ["./img/img1.png", "./img/img2.png"]
+    }
   },
   {
-     "id_prato": 101,
-    "dia": "2025-06-30T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
-  },
-  {
-     "id_prato": 102,
-    "dia": "2025-07-01T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
-  },
-  {
-     "id_prato": 103,
-    "dia": "2025-07-02T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
-  },
-  {
-     "id_prato": 104,
-    "dia": "2025-07-03T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
-  },
-  {
-     "id_prato": 105,
-    "dia": "2025-07-04T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
-  },
-    {
-     "id_prato": 106,
-    "dia": "2025-07-05T00:00:00.000-03:00",
-    "turno": "manhã",
-    "principal": "feijoada, arroz, farofa, couve",
-    "sobremesa": "laranja",
-    "bebida": "suco de laranja",
-    "imagem": "https://t3.ftcdn.net/jpg/05/10/26/64/240_F_510266490_TDUQ0BozChlZR2PYYZBYVjitIG56fwcI.jpg",
-    "id_usuario": 1
+    "data": "2025-10-27T00:00-03:00",
+    "turno": "noite",
+    "refeicao": {
+      "titulo": "janta",
+      "horario": "20:40",
+      "itens": ["arroz", "feijão", "couve", "farofa"],
+      "bebida": "limonada",
+      "img": ["./img/img1.png", "./img/img2.png"]
+    }
   }
-],
+]
+,
   "votacao": [
   {
     "id_voto": 1,
